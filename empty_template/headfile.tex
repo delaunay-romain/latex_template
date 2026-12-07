@@ -11,7 +11,13 @@
 % Random text generator package
 \usepackage{lipsum}
 
-\usepackage{cite}
+\usepackage[
+backend=biber,
+style=alphabetic,
+sorting=ynt
+]{biblatex}
+
+% \usepackage{cite}
 \usepackage{xurl}
 % Hyperlink package
 \usepackage{hyperref}
@@ -400,6 +406,7 @@ list text={Exercice avec solution à la page \pageref{sol:#2}},#1}
 
 
 
+\usepackage{csquotes}
 % --- Exercises and solutions environments ---- 
 %Use this package for correct use of exercise and answer environment.
 % \usepackage{exercise}

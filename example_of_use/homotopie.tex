@@ -1,0 +1,390 @@
+Dans la suite, nous pourrons être amenés à emprunter du vocabulaire (ou des résultats) de la théorie
+des catégories et qui seront supposés connus.
+Commençons par quelques généralités.
+
+\begin{definition}{(Homotopie d'applications continues)}
+	\label{def:apphomotope}
+	Soient $X,Y$ deux espaces topologiques et $f,g : X \to Y$ deux applications continues.
+	On dit que $f$ et $g$ sont homotopes s'il existe une application continue $F : X \times [0,1] \to Y$
+	vérifiant :
+	\begin{enumerate}
+		\item $\forall x \in X, F(x,0) = f (x)$.
+		\item $\forall x \in X, F(x,1) = g (x)$.
+	\end{enumerate}
+	Autrement dit, $f$ et $g$ sont homotopes si on peut passer de manière continue de $f$ à $g$.
+\end{definition}
+
+\begin{example}
+	\blank
+	\begin{enumerate}
+		\item Toute application $f : X \to [a,b]$ est homotope à une fonction constante. En effet, on peut définir
+		      $F (x,t) = (1-t) f (x) + ta$ qui est une application continue de $[0,1]\times X$ dans $[a,b]$.
+		\item Toute application continue non surjective $f : X \to \mathbb{S}^2$ est homotope à une application constante.
+		      En effet, si on pose $y_0 \in \mathbb{S}^2 \setminus f (X)$, on définit $F (x,t) = \frac{(1-t) f (x) - ty_0}{\norm{  (1-t) f (x) - t y_0} }$
+		      qui est une application continue de $[0,1] \times X$ dans $\mathbb{S}^2$.
+	\end{enumerate}
+\end{example}
+
+Plus généralement, on peut définir une relation d'homotopie relativement à une partie.
+
+\begin{definition}{(Homotopie d'applications continues relative à une partie)}
+  \label{def:relhomotopie}
+	Soient $X,Y$ deux espaces topologiques et $A \subset X$. On dit que $f,g : X \to Y$ sont
+	homotopes relativement à $A$ s'il existe une application continue $F : X \times [0,1] \to Y$
+	vérifiant :
+
+	\begin{enumerate}
+		\item $\forall x \in X, F (x,0) = f (x)$
+		\item $\forall x \in X, F (x,1) = g (x)$
+		\item $\forall t \in [0,1], \forall a \in A, F (a,t) = f (a) = g (a)$
+		      (autrement dit, $F$ est constante sur $A \times [0,1]$.
+	\end{enumerate}
+\end{definition}
+
+Cette définition permet d'ajouter également des contraintes. Évidemment, dans le cas où $A = \emptyset$,
+on retrouve l'homotopie usuelle.
+Dans la suite, on notera $f \sim_A g$ pour dire que $f$ est homotope relativement à $A$ avec $g$
+et simplement $f \sim g$ si $A = \emptyset$ (ou de manière équivalente si $f$ est homotope à $g$).
+Généralement, on peut remarquer la propriété suivante :
+
+\begin{proposition}{}
+	\label{prop:homotopeequiv}
+	Soient $X,Y$ deux espaces topologiques et $A \subset X$. La relation d'homotopie relativement à $A$
+	est une relation d'équivalence sur $\mathcal{C}(X,Y)$. De plus pour $Z$ un espace topologique, pour $f_1,f_2 \in \mathcal{C}(X,Y)$
+	et $g_1,g_2 \in \mathcal{C}(Y,Z)$ telles que $f_1 \sim f_2$ et $g_1 \sim g_2$, on a $g_1 \circ f_1 \sim g_2 \circ f_2$.
+\end{proposition}
+
+\begin{proof}
+	Il suffit de montrer les trois axiomes définissant une relation d'équivalence.
+\end{proof}
+
+\begin{proofr}
+	\underline{(Refléxivité)} : Soit $f \in \mathcal{C} (X,Y)$. On pose $F : (t,x) \in [0,1]\times X \mapsto f (x) \in Y$.
+	L'application $F$ est évidemment continue et pour $x \in X$, $F (0,x) = f (x)$, $F (1,x) = f (x)$,
+	pour $a \in A,t \in [0,1]$, $F (t,a)=f (a)$.
+\end{proofr}
+
+\proofspace
+
+\begin{proofr}
+	\underline{(Symétrie)} : Soient $f,g \in \mathcal{C}(X,Y)$ homotope relativement à $A$. On note $F$ l'application
+	adaptée à l'homotopie des deux fonctions en jeu. On définit alors $\hat {F} : (t,x) \mapsto F (1-t,x)$.
+	Alors pour tout $x \in X, a \in A, t \in [0,1]$, on a $\hat{F} (0,x) = F (1,x) = g (x)$,
+	$\hat {F} (1,x) = F (0,x) = f (x)$, et $\hat {F} (t,a) = F (1-t,a) = f (a) = g (a)$.
+\end{proofr}
+
+\proofspace
+
+\begin{proofr}
+	\underline{(Transitivité)} : Soient $f,g,h \in \mathcal{C} (X,Y)$ telles que $f$ (resp. g) est homotope relativement à $A$
+	avec $g$ (resp. h). On note $F$ et $G$ les fonctions associées à la définition d'homotopie relative à $A$.
+
+	On définit alors $H : (t,x) \mapsto \begin{cases}
+			F (2t,x) \textup{ si } t \leq 1/2 \\
+			G (2t-1,x) \textup{ si } t > 1/2
+		\end{cases}$. $H$ est continue et vérifie à nouveau l'ensemble des axiomes nécessaires pour montrer
+	que $f$ est homotope relativement à $A$ avec $h$.
+\end{proofr}
+
+\begin{proofe}
+	Montrons enfin la compatibilité avec les compositions d'applications continues.
+	On note $F : [0,1] \times X \to Y$ et $G : [0,1] \times Y \to Z$ les homotopies associées relativement
+	à $f_1,f_2$ et $g_1,g_2$. On définit alors $H : (t,x) \in [0,1] \times X \mapsto G (t,F (t,x))$.
+	$H$ est continue par composition de telles fonctions et pour $x \in X$, $H (0,x) = G (0,F (0,x))
+		= g_1 (F (0,x)) = g_1 (f_1 (x)) = g_1 \circ f_1 (x)$. De même $H (1,x) = g_2 \circ f_2 (x)$.
+
+	D'où le résultat souhaité.
+
+	\qed
+\end{proofe}
+
+Cette propriété sur les applications continues permet de définir une relation d'équivalence sur les espaces
+topologiques, à savoir le type d'homotopie.
+
+\begin{definition}{}
+	On définit la catégorie $\textup{Top}$ des espaces topologiques, dont les morphismes sont donnés
+	par les applications continues et la composition est celle usuelle des fonctions.
+	De cette catégorie on définit la catégorie quotient $\textup{hoTop}$, appelée la catégorie d'homotopie,
+	dont les objets sont les espaces topologiques et les morphismes sont les classes d'homotopies d'applications.
+	La composition est celle induite sur les classes d'homotopie et a bien un sens d'après la \cref{prop:homotopeequiv}.
+
+\end{definition}
+
+\begin{definition}{(Type d'homotopie)}
+	On dit que $X$ et $Y$, deux espaces topologiques, ont même type d'homotopie s'il existe deux applications
+	continues $f : X \to Y$ et $g : Y \to X$ telles que $f \circ g \sim \id_Y$ et $g \circ f \sim \id_X$.
+	Sur le plan catégorique, elle ont même type d'homotopie si $\textup{Isom}(X,Y) \neq \emptyset$, ou autrement dit
+	s'ils sont isomorphes dans $\textup{hoTop}$.
+	Un espace $X$ est dit contractible si $X \simeq *$, l'espace définit par un unique point.
+\end{definition}
+
+À nouveau, si on note $X \sim Y$ si, et seulement si $X$ et $Y$ ont même type d'homotopie, alors on
+définit une relation d'équivalence.
+
+\begin{definition}{Invariant topologique}
+	On appelle invariant topologique tout foncteur $F : \textup{Top} \to \mathcal{C}$ qui est constant sur les classes d'homotopies,
+	ou encore, qui se factorise en un foncteur $\bar{F} : \textup{hoTop} \to \mathcal{C}$.
+\end{definition}
+
+\begin{remark}
+	La catégorie $\textup{hoTop}$ muni du foncteur "passage au classes d'homotopie" $(\textup{hoTop}, \pi)$
+	est caractérisé par la propriété universelle suivante : Pour toute paire $(\mathcal{C}, F)$ telle que
+	$F : \textup{Top} \to \mathcal{C}$ avec $F$ constante sur les classes d'homotopie, il existe un unique
+	foncteur $\bar{F} : \textup{hoTop} \to \mathcal{C}$ tel que $F = \bar{F} \circ \pi$, c'est-à-dire,
+	faisant commuter le diagramme suivant (dans $\textup{Cat}$) :
+
+	\begin{center}
+		\begin{tikzcd}[column sep=1.5cm, row sep=1.5cm]
+			\textup{Top} \arrow[r,"F"] \arrow[d,"\pi"] & \mathcal{C} \\
+			\textup{hoTop} \arrow[ru,"\bar{F}"']
+		\end{tikzcd}
+	\end{center}
+
+  Et alors la catégorie $\textup{hoTop}$ est l'unique catégorie à isomorphisme près vérifiant cette propriété universelle.
+
+  En prenant un point de vue plus générale, on peut définir $\textup{hoTop}$ comme $\textup{Top}[\textup{h-eq}^{-1}]$,
+  la localisation de $\textup{Top}$ en $\textup{h-eq}$ l'ensemble des équivalences d'homotopies (c'est-à-dire les
+  applications continues $f$ telles qu'il existe $g$ avec $fg \sim \id_{Y}$ et $gf \sim \id_{X}$.
+\end{remark}
+
+\begin{proposition}{}
+	Soient $X,Y$ deux espaces topologiques homéomorphes. Alors $X$ et $Y$ ont même type d'homotopie.
+\end{proposition}
+
+\begin{proof}
+	On a directement deux fonctions continues $f,g$ telles que $f \circ g = \id_Y (\sim \id_Y)$
+	et $g \circ f = \id_X (\sim \id_X)$.
+  Autrement, on peut également citer simplement la fonctorialité du passage aux classes d'homotopie
+  (et donc deux espaces topologiques $X \simeq Y$ isomorphes dans $\textup{Top}$ le seront dans $\textup{hoTop}$).
+
+	\qed
+\end{proof}
+
+\begin{remark}
+	L'implication réciproque n'est pas vraie en général (on a donc des espaces topologiques isomorphes dans
+  $\textup{hoTop}$ qui ne le sont pas dans $\textup{Top}$). On peut prendre par exemple
+	$X = \mathbb{S}^1$ et $Y = \mathbb{S}^1 \cup ([1,2] \times \{0\})$.
+	Ce sont deux espaces non homéomorphes car $X \setminus \{ (1,0)\}$ est connexe
+	tandis que $Y \{ (1,0)\}$ ne l'est pas.
+	Ils ont en revanche même type d'homotopie. En effet, prenons pour $f : X \to Y$ l'injection
+	canonique et $g : Y \to X$ telle que $g (x) = x$ si $x \in \mathbb{S}^1$ et $g (x) = (0,1)$ sinon.
+	Alors $g \circ f = \id_X$, et $f \circ g \sim \id_Y$ via $F (t,x) = x$ si $x \in \mathbb{S}^1$
+	et $F (t,x) = (1-t)x + t (0,1)$ sinon.
+
+  Par ailleurs, on a un exemple très classique ici d'équivalence d'homotopie lorsqu'on a deux espaces
+  topologiques $X,Y$ avec une application injective $\iota : X \to Y$ et une retraction $r : Y \to X$ telle que
+  $ri = \id_{X}$ et $ir \sim \id_{Y}$.
+  Une utilisation classique est pour montrer que $X \simeq X \times [0,1]$.
+\end{remark}
+
+\begin{definition}{(Lacet)}
+	Pour $X$ un espace topologique, on dit que $\alpha : [0,1] \to X$ est un chemin si $\alpha$ est une
+	application continue telle que. Si $\alpha (0) = \alpha (1) =: x_0$, on
+	dira que $\alpha$ est lacet de $(X,x_0)$.
+
+	On dit que $\alpha$ et $\beta$, deux chemins de $X$, sont homotopes à extrèmités fixées si $\alpha \sim _A \beta$
+	pour $A = \{ 0,1\}$. Si le contexte le permet, on dira simplement que $\alpha$ et $\beta$ sont homotopes
+	et on notera $\alpha \simeq \beta$.
+	C'est une relation d'équivalence à nouveau par la \cref{prop:homotopeequiv}.
+	On notera $[\alpha]$ la classe d'équivalence de $\alpha$ pour la relation d'homotopie (à extrèmités fixées).
+
+	Pour $x \in X$, on notera $\gamma_x$ le chemin continu égal à $x$.
+
+	Pour $\alpha$ un chemin, on notera $\bar{\alpha} : t \mapsto \alpha (1-t)$ que l'on appelle le chemin
+	inverse de $\alpha$.
+
+	Enfin, dès lors que $\alpha, \beta$ sont des chemins tels que $\beta (0) = \alpha (1)$, on définit
+	la concaténation de $\alpha$ et $\beta$, notée $\alpha \cdot \beta$, tel que $\alpha \cdot \beta (t) = \alpha (2t)$
+	si $t \leq 1/2$ et $\alpha \cdot \beta (t) = \beta (2t-1)$ si $t \geq 1/2$.
+\end{definition}
+
+De nombreuses propriétés émanent de cette relation d'équivalence, que l'on peut résumer dans la proposition qui suit.
+
+\begin{proposition}{}
+	\label{prop:equihomgroupe}
+	En supposant que les chemins sont toujours adaptés de manière à rendre l'écriture des expressions suivantes
+	légale, on a les propriétés suivantes :
+
+	\begin{enumerate}
+		\item Si $\alpha_1 \simeq \alpha_2$, alors $\bar{\alpha}_1 \simeq \bar{\alpha}_2$.
+		\item Si $\alpha_1 \simeq \alpha_2$ et $\beta_1 \simeq \beta_2$, alors $\alpha_1 \cdot \beta_1 \simeq \alpha_2 \cdot \beta_2$.
+		\item $(\alpha_1 \cdot \alpha_2) \cdot \alpha_3 \simeq \alpha_1 \cdot( \alpha_2 \cdot \alpha_3)$.
+		\item En notant $x = \alpha (0)$ et $y = \alpha (1)$, on a $\gamma_{x} \cdot \alpha \simeq \alpha \cdot \gamma_y \simeq \alpha $.
+		\item $\alpha \cdot \bar{\alpha} \simeq \gamma_x$ et $\bar{\alpha} \cdot \alpha \simeq \gamma_y$.
+	\end{enumerate}
+\end{proposition}
+
+Notons alors $\gamma (X,x_0)$ l'ensemble des lacets de $(X,x_0)$. On note $\pi ^1 (X,x_0) := \faktor{\gamma (X,x_0)}{\simeq}$.
+De la \cref{prop:equihomgroupe}, on en déduit que l'on peut donner à cet ensemble une structure de groupe, en définissant
+$[\alpha] \cdot [\beta] := [\alpha \cdot \beta]$ pour tout $\alpha,\beta \in \gamma (X,x_0)$. Cette loi est bien
+associative, de neutre $[\gamma_{x_0}]$, et tel que pour $[\alpha] \in \pi ^1 (X,x_0)$, $[\alpha]^{-1} = [\bar{\alpha}]$.
+
+\begin{definition}{}
+	Pour $X$ un espace topologique et $x_0 \in X$, on appelle $\pi ^1 (X,x_0)$ le groupe fondamental de $X$ pointé en $x_0$.
+	On le nomme parfois également groupe de Poincaré ou premier groupe d'homotopie.
+\end{definition}
+
+On peut relier les groupes fondamentaux d'un même groupe, pointé en des points différents si le contexte le permet.
+
+\begin{proposition}{}
+	\label{prop:conjgroupfond}
+	Soient $x,y \in X$ tels qu'il existe un chemin $\gamma$ de $X$ vérifiant $\gamma (0) = x$ et $\gamma (1) = y$.
+
+	Alors $\pi ^1 (X,x) \sim \pi ^1 (X,y)$ via $[\alpha] \mapsto [ \gamma \cdot \alpha \cdot \bar{\gamma}]$.
+
+	En particulier, si $X$ est connexe par arcs, alors pour toute paire $(x,y) \in X^2$, $\pi ^1 (X,x) \sim \pi ^1 (X,y)$.
+
+\end{proposition}
+
+\begin{corollary}{}
+	\label{cor:isomgroupfondhomotope}
+	Soit $\varphi, \psi : X \to Y$ des applications continues homotopes. Pour tout $x \in X$, il existe
+	un isomorphisme de groupe $\Phi : \pi ^1 (Y , \varphi (x)) \to \pi ^1 (Y , \psi (x))$ vérifiant
+	$\pi ^1 (\varphi) = \Phi \circ \pi ^1 (\psi )$, c'est-à-dire, faisant commuter le diagramme suivant
+
+	\begin{center}
+		\begin{tikzcd}[column sep=1.5cm, row sep=1.5cm]
+			\pi^1 (X,x) \arrow[r,"\pi^1 (\varphi)"] \arrow[rd,"\pi^1 (\psi)"] & \pi^1 (Y , \varphi (x)) \\
+			& \arrow[u,"\Phi"] \pi^1 (Y, \psi (x))
+		\end{tikzcd}
+	\end{center}
+\end{corollary}
+
+\begin{proof}
+	Dans un premier temps, pour obtenir l'isomorphisme, il suffit de voir que pour $H$ une homotopie
+	associée à $\varphi$ et $\psi $, il existe un chemin reliant $\varphi (x)$ à $\psi (x)$ via
+	$\gamma : t \mapsto H (x,t)$. On applique alors la \cref{prop:conjgroupfond}.
+
+	Ensuite, on montre que le diagramme présenté est commutatif.
+
+	Celà revient à montrer que pour tout $\alpha \in \gamma (X,x)$, $\gamma \cdot (\psi \circ \alpha) \cdot \gamma^{-1} \simeq \varphi \circ \alpha$.
+
+	Pour ce faire, on cherche à construire une application continue $G : [0,1]^2 \to Y$ telle que :
+
+	\begin{enumerate}
+		\item $G (0,t) = \gamma \cdot (\psi \cdot \alpha) \cdot \bar{\gamma} (t)$ pour $t \in [0,1]$.
+		\item $G (1,t) = \varphi \circ \alpha (t)$ pour $t \in [0,1]$.
+		\item $G (s,0) = G (s,1) = \varphi (x)$.
+	\end{enumerate}
+
+	\qed
+\end{proof}
+
+Il suffit de voir que l'application définie admet pour réciproque la conjugaison par $[\gamma^{-1}]$. À noter
+qu'il n'y a, a priori, aucun choix canonique pour $\gamma$ et pour l'isomorphisme.
+
+On peut également relier les groupes fondamentaux entre deux espaces topologiques reliés par une application
+continue.
+
+\begin{proposition}{}
+	\label{prop:groupfondimg}
+	Soit $\varphi : X \to Y$ une application continue. On note $x_0 \in X$ et $y_0 = \varphi (x_0)$.
+	L'application $\varphi$ induit un morphisme de groupe $\pi^1 (\varphi) : \pi ^1 (X,x_0) \to \pi ^1 (Y,y_0) $
+	via $\pi ^1 ([\alpha]) := [ \varphi \circ \alpha]$ pour tout $\alpha \in \gamma (X,x_0)$.
+\end{proposition}
+\begin{proof}
+	Il faut d'abord vérifier que si $\alpha \simeq \beta$ alors $\varphi \circ \alpha \simeq \varphi \circ \beta$
+	pour pouvoir définir $\pi^1 (\varphi)$. Cela vient du fait que si $H$ est une homotopie entre $\alpha$ et $\beta$,
+	alors $\varphi \circ H$ en est une pour $\varphi \circ \alpha$ et $\varphi \circ \beta$. Ensuite, le fait que cette application soit un morphisme de groupe
+	provient du fait que $\varphi \circ (\alpha \cdot \beta) = (\varphi \circ \alpha) \cdot (\varphi \circ \beta)$.
+
+	\qed
+\end{proof}
+
+\begin{application}{}
+
+	Soient $X,Y$ deux espaces topologiques et $p_X,p_Y$ les projections canoniques associées à $X \times Y$, et
+	$x_0 \in X, y_0 \in Y$.
+	L'application $\pi ^1 (p_X) \times \pi ^1 (p_Y) : \pi ^1 (X \times Y , (x_0,y_0)) \to \pi ^1 (X,x_0) \times \pi ^1 (Y,y_0)$
+	est un isomorphisme de groupe, d'inverse $([\alpha],[\beta]) \mapsto ( [ \alpha \times \beta])$.
+\end{application}
+
+\begin{theorem}{}
+	\label{thm:equivhomgroupfond}
+	Supposons que $X$ et $Y$ ait même type d'homotopie. Alors $\pi^1 (X,x)$ est isomorphe au groupe $\pi ^1 (Y, \varphi (x))$
+	où $\varphi$ est l'équivalence d'homotopie.
+\end{theorem}
+
+
+\begin{definition}{(Catégorie relative)}
+  On définit la catégorie $\textup{Top}_{(2)}$ par la catégorie dont les objets sont 
+  les paires $(X,A)$ avec $X$ un espace topologique et $A \subseteq X$, les morphismes $f : (X,A) \to (Y,B)$
+  sont les applications continues $f : X \to Y$ telles que $f ( A) \subseteq B$, et la composition est celle usuelle.
+  On définit la catégorie $\textup{Top}_{*}$ comme la sous-catégorie pleine de $\textup{Top}_{(2)}$
+  où les parties $A$ sont des singletons.
+\end{definition}
+
+Pour parler d'homotopie dans cette catégorie, il faudrait considérer un ensemble d'applications continues
+$F_t : X \to Y$, variant continûment de $f : X \to Y$ à $g : X \to Y$ et toute vérifiant $F_t (A) \subseteq B$.
+C'est pourquoi on peut définir une relation d'homotopie relative dans cette catégorie par $f \sim g$ si, et seulement s'il
+existe $F : X \times [0,1] \to Y$ continue telle que $F (\cdot,0) = f$, $F (\cdot,1)= g$ et $F (A,t) \subseteq B$
+pour tout $t \in [0,1]$.
+Ceci donne alors naissance aux catégories quotients $\textup{hoTop}_{(2)}$ et $\textup{hoTop}_{*}$.
+
+À noter que cela n'est pas équivalent à la notion d'homotopie relative définie précédemment par $f \sim_{A} g$
+dans la \cref{def:relhomotopie}. Cette dernière est plus restrictive puisque l'on compare dans ce cas des applications
+qui sont égales sur une sous-partie $A$ de $X$. Il faut tout de même nuancer ce dernier propos en remarquant
+que si l'on considère la catégorie $\textup{Top}_*$, alors la relation $f \sim g ~ \textup{rel}~ x_0$
+donne exactement une relation d'homotopie pour la catégorie $\textup{Top}_*$.
+
+\begin{example}
+  Un exemple usuel est un retract de déformation fort (strong retract deformation), donné par $\iota : X \to Y$
+  et $r : Y \to X$ telles que $ri = \id_{X}$ et $ir \sim \id_{Y} \textup{rel} i (X)$ (donc ne modifie que $Y \setminus X$).
+  Nous avons déjà étudiés de tels exemples avec notamment $X = \mathbb{S}^1$ et $Y = \mathbb{S}^1 \cup ([1,2] \times \{0\})$.
+  La notion de rétract fort est transitive. De ce fait, on peut montrer aisément que $S^1$ est un rétract fort
+  de $S^3 \setminus S^1$. En effet, on montre que $S^1$ est un rétract fort de $\mathbb{R}^2 \setminus \{0\}$ qui 
+  est lui-même un rétract fort de $\mathbb{R}^3 \setminus \mathbb{R}z$, qui est lui même homéomorphe
+  à $S^3 \setminus S^1$.
+\end{example}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

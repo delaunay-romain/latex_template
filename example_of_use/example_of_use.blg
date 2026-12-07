@@ -1,0 +1,19 @@
+[0] Config.pm:308> INFO - This is Biber 2.20
+[0] Config.pm:311> INFO - Logfile is 'example_of_use.blg'
+[32] biber:340> INFO - === mar. déc.  8, 2026, 00:29:34
+[39] Biber.pm:420> INFO - Reading 'example_of_use.bcf'
+[68] Biber.pm:991> INFO - Using all citekeys in bib section 0
+[76] Biber.pm:4463> INFO - Processing section 0
+[80] Biber.pm:4654> INFO - Looking for bibtex file 'biblilatex.bib' for section 0
+[81] bibtex.pm:1713> INFO - LaTeX decoding ...
+[89] bibtex.pm:1519> INFO - Found BibTeX data source 'biblilatex.bib'
+[154] UCollate.pm:68> INFO - Overriding locale 'fr-FR' defaults 'variable = shifted' with 'variable = non-ignorable'
+[154] UCollate.pm:68> INFO - Overriding locale 'fr-FR' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[154] Biber.pm:4283> INFO - Sorting list 'ynt/global//global/global/global' of type 'entry' with template 'ynt' and locale 'fr-FR'
+[154] Biber.pm:4289> INFO - No sort tailoring available for locale 'fr-FR'
+[162] bbl.pm:676> INFO - Writing 'example_of_use.bbl' with encoding 'UTF-8'
+[166] bbl.pm:779> INFO - Output to example_of_use.bbl
+[166] Biber.pm:131> WARN - ISBN '978-1-032-76554-9 978-1-041-02924-3' in entry 'munkres_elements_2025' is invalid - run biber with '--validate_datamodel' for details.
+[166] Biber.pm:131> WARN - ISBN '978-1-4419-9981-8 978-1-4419-9982-5' in entry 'lee_introduction_2012' is invalid - run biber with '--validate_datamodel' for details.
+[166] Biber.pm:131> WARN - ISBN '978-1-4419-3103-0 978-1-4757-6848-0' in entry 'bredon_topology_1993' is invalid - run biber with '--validate_datamodel' for details.
+[166] Biber.pm:133> INFO - WARNINGS: 3

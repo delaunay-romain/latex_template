@@ -1,0 +1,17 @@
+\babel@toc {french}{}\relax 
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{\numberline {1}Préambule}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Quelques rappels de topologie}{5}{section.1.2}%
+\contentsline {chapter}{\numberline {2}Homotopie}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Généralités}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Constructions catégoriques}{20}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Smash-produit}{20}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Construction des groupes d'homotopie}{20}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Fibrations, Cofibrations}{20}{section.2.5}%
+\contentsline {chapter}{\numberline {3}Topologie algébrique des variétés [M2]}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Groupes d'homologie singulière}{21}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Complexes simpliciaux et Groupes d'homologie simpliciale}{21}{section.3.2}%
+\contentsline {section}{\numberline {3.3}CW-complexes et Groupes d'homologie cellulaire}{21}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Homologie des variétés}{21}{section.3.4}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

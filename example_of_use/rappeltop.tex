@@ -1,0 +1,486 @@
+On suppose la plupart des résultats de topologie niveau L3 acquis, mais on en rappelle certains utiles
+pour la suite. Dans la suite, on notera simplement $X$ un espace topologique, en notant $\textup{Ouv}(X)$
+ses ouverts s'il n'y a pas d'ambiguïté sur la topologie définie sur $X$.
+
+\begin{lemma}{}
+  \label{lem:adhintprod}
+  Soient $X,Y$ deux espaces topologiques et $A \subseteq X$, $B \subseteq Y$. Alors 
+  $\overline{A \times B} = \overline{A} \times \overline{B}$ et $\textup{Int} ( A \times B)
+  = \textup{Int}(A) \times \textup{Int} (B)$.
+\end{lemma}
+
+\begin{proof}
+  Dans un premier temps, on a $A \times B \subseteq \overline{A} \times \overline{B}$, et 
+  $\overline{A} \times \overline{B}$ est fermé. Donc $\overline{A \times B} \subseteq \overline{A} \times \overline{B}$.
+
+  Réciproquement, si $(x,y) \in \overline{A} \times \overline{B}$, alors pour un ouvert $W$ contenant $(x,y)$,
+  on peut se donner $x \in U, y \in V$ tels que $U \times V \subseteq W$, et avec $U \cap A \neq \emptyset,
+  V \cap B \neq \emptyset$.
+
+  De même pour l'intérieur, comme $\textup{Int} (A) \times \textup{Int} (B) \subseteq A \times B$ est un 
+  ouvert, on a une première inclusion $\textup{Int} ( A) \times \textup{Int} (B) \subseteq \textup{Int}(A \times B)$.
+  Pour l'inclusion réciproque, il suffit de remarquer qu'un ouvert de $X \times Y$ est de la forme $U \times V$
+  avec $U,V$ des ouverts respectivement de $X$ et $Y$.
+
+  \qed
+\end{proof}
+
+\begin{lemma}{}
+  \label{lem:boundaryprod}
+  Soient $X,Y$ des espaces topologiques et $A \subseteq X$, $B \subseteq Y$. Alors $\partial (A \times B)
+  = \partial A \times \bar{B} \cup \bar{A} \times \partial B$.
+\end{lemma}
+
+La preuve de ce dernier lemme découle directement du \cref{lem:adhintprod}, en écrivant que 
+$\partial (A \times B) = \overline{A \times B} \setminus \textup{Int} (A \times B) =
+\overline{A}\times \overline{B} \setminus \textup{Int}(A) \times \textup{Int}(B)$.
+
+À noter également que les frontières successives d'ensembles peuvent valoir "n'importe quoi", au sens où
+pour $A = \mathbb{Q} \subseteq \mathbb{R}$, $\partial A = \mathbb{R}$, $\partial \partial A = \emptyset$,
+pour $B = ]0,1[ \subseteq \mathbb{R}$, $\partial B = \{-1,1\}$, $\partial \partial B = \{-1,1\}$,
+puis $\partial^n B = \{ -1 , 1 \}$.
+
+\begin{remark}
+  On peut interpréter la formule du \cref{lem:boundaryprod} à l'aide de la formule de Leibniz et
+  de la théorie de la mesure. Pour tous les détails, voir \href{https://math.stackexchange.com/questions/939599/is-the-product-rule-for-the-boundary-of-a-cartesian-product-of-closed-sets-an}{
+  ce post MathStackExchange}. L'idée est de considérer les dérivées de mesures de la même manière que pour
+  les fonctions. Pour $\mu$ une mesure, on définit $\mu_t' := \lim_{h \to 0} \frac{1}{h} (\mu _{t+h} - \mu _{t}) $. 
+  La dérivée d'une mesure produit vérifie la formule de Leibniz car les produit et somme jouent le même rôle
+  que pour les fonctions. Avec les bonnes mesures (permettant d'obtenir la frontière), on obtient bien la formule souhaitée.
+\end{remark}
+
+\begin{lemma}{}
+  Une intersection quelconque de topologie d'un ensemble $X$ est une topologie.
+\end{lemma}
+
+\begin{definition}{(Base, prébase d'une topologie)}
+  Soit $X$ un ensemble et $\mathcal{F} \subseteq \mathcal{P}(X)$ une famille de sous-ensembles de $X$.
+  On définit la topologie engendrée par $\mathcal{F}$, noté $\tau _{\mathcal{F}}$ comme l'intersection
+  de toutes les topologies sur $X$ contenant $\mathcal{F}$. Une définition intrinsèque équivalente est
+  la suivante $\tau _{\mathcal{F}} := \{ \bigcup_{i \in I} A_i ~|~ I $ est quelconque et $A_i$ est une
+  intersection finie d'éléments de $\mathcal{F} \} = "\{ \bigcup_{\textup{quelconque}} \bigcap_{\textup{finies}} A ~|~ A \in \mathcal{F} \}"$.
+
+  Si une certaine topologie $\tau$ de $X$ vérifie $\tau = \tau _{\mathcal{F}}$, on dit que $\mathcal{F}$ est
+  une prébase de $\tau$.
+
+  Une base d'une topologie $\tau$ est une famille $\mathcal{B} \subseteq \tau$ telle que pour tout $\mathcal{O} \in \tau$,
+  pour tout $x \in \mathcal{O}$ il existe $B \in \mathcal{B}$, $x \in B \subseteq \mathcal{O}$.
+\end{definition}
+
+En particulier, si $\mathcal{B}$ est une base de $\tau$, alors $\tau _{\mathcal{B}} = \tau$, autrement dit,
+une base est une prébase.
+
+\begin{proposition}{}
+  Une prébase est une base si, et seulement si pour tous $A,B \in \mathcal{F}$, pour tous $x \in A \cap B$,
+  il existe $C \in \mathcal{F}$ avec $x \in C \subseteq A \cap B$.
+\end{proposition}
+
+Les bases et prébases servent à vérifier plus aisément la continuité d'une application entre espaces 
+topologiques via la proposition suivante : 
+
+\begin{proposition}{}
+  Soit $f : X \to Y$ une application entre deux espaces topologiques et $\mathcal{F}$ une (pré)base de la topologie
+  sur $Y$. $f$ est continue si, et seulement si pour tout $F \in \mathcal{F}$, $f ^{-1} (F) \in \tau^{X}$.
+\end{proposition}
+
+\begin{definition}{(Espaces $T_0,T_1,T_2$)}
+  Soit $X$ un espace topologique. On dit que $X$ est
+  \begin{enumerate}
+    \item $T_0$ si pour tous $x \neq y$ il existe $x \in U$, $y \in V$ tel que $x \notin U$ ou $y \notin V$
+    \item $T_1$ si pour tous $x \neq y$ il existe $x \in U$, $y \in V$ tel que $x \notin U$ et $y \notin V$
+    \item $T_2$ si pour tous $x \neq y$ il existe $x \in U$, $y \in V$ tel que $U \cap V = \emptyset$.
+      On dit également dans ce cas que $X$ est séparé.
+  \end{enumerate}
+\end{definition}
+
+On voit assez aisément qu'un espace $T_2$ est $T_1$ et qu'un espace $T_1$ est $T_0$. On possède une
+caractérisation assez pratique pour les espaces $T_1$.
+
+\begin{proposition}{}
+  \label{prop:T1ssisingleton}
+  Soit $X$ un espace topologique. $X$ est $T_1$ si, et seulement si les singletons sont fermés.
+\end{proposition}
+
+\begin{proof}
+  Dans un premier temps, si les singletons sont fermés, alors la propriété $T_1$ est trivialement vérfiée
+  en prenant pour $x \neq y$ les ouverts $U = \{y\}^c$ et $V = \{x\}^c$.
+
+  Ensuite, supposons que $X$ est $T_1$. Soit $x \in X$. Montrons que $\{x\}^c$ est ouvert. Soit $\{x\}^c = \emptyset$
+  auquel cas on n'a rien à faire, soit $\{x\}^c \neq \emptyset$. Dès lors, pour $y \neq x$, on peut se donner
+  par propriété $T_1$ deux ouverts $U_y$ et $V_y$ de $X$ avec $x \in U_y$, $y \in V_y$ et $x \notin V_y$ (et $y \notin U_y$).
+  Ainsi, on a $\{x\}^c = \bigcup_{y \neq x} V_y$ qui est une réunion d'ouvert. D'où le résultat.
+
+  \qed
+\end{proof}
+
+Par ailleurs, on peut remplacer dans la proposition précédente le mot singleton par ensemble fini
+car les ensembles finis sont des réunions finis de singleton (et donc sont fermés).
+
+
+\begin{definition}{}
+	Soit $X$ un espace topologique. On dit que $X$ est quasi-compact si $X$ vérifie la propriété suivante dite de Borel-Lebesgue : Pour toute famille
+      $(\mathcal{O}_i)_{i \in I}$ d'ouverts formant un recouvrement de $X$, c'est-à-dire tels que 
+      $X = \bigcap_{i \in I} \mathcal{O}_i$, il existe $J \subseteq I$ fini tel que $X = \bigcap_{j \in J} \mathcal{O}_j$.
+      On dit que $X$ est compact si $X$ est séparé et quasi-compact.
+
+\end{definition}
+
+Il vient trivialement qu'un sous-ensemble de $X$ muni de la topologie induite est séparé dès lors que $X$
+l'est. Pour les quasi-compact, cela n'est pas vrai d'une manière générale mais on a le résultat suivant.
+Si $K \subseteq X$, alors $K$ est quasi-compact (pour la topologie induite) si, et seulement si
+on a la propriété de Borel-Lebesgue en remplaçant les égalités par des inclusions.
+
+\begin{proposition}{}
+  Soit $F$ un fermé d'un espace quasi-compact $X$. Alors $F$ est quasi-compact.
+\end{proposition}
+
+On a également une forme de réciproque à ce résultat.
+
+\begin{proposition}{}
+  \label{prop:compactestferme}
+  Soit $F$ un sous-espace (quasi-)compact de $X$ séparé. Alors $F$ est un fermé de $X$.
+\end{proposition}
+\begin{proof}
+  On va montrer que $F^c$ est ouvert. Soit $F^c = \emptyset$ auquel cas on a fini, soit $F^c \neq \emptyset$.
+  Dans ce cas, on se donne $x \in F^c$. Comme $X$ est séparé, pour tout $y \in F$, on peut se donner deux ouverts
+  $U_{x,y}, V_{x,y}$ tels que $U_{x,y} \cap V_{x,y} = \emptyset$ et $x \in U_{x,y}, y \in V_{x,y}$.
+  Dès lors, on remarque que $K \subseteq \bigcup_{y \in K} V_{x,y}$. Par propriété de Borel-Lebesgue,
+  on peut en extraire un sous-recouvrement fini. Autrement dit, on peut se donner $\{y_1,\ldots,y_n\} \subseteq F$
+  tels que $K \subseteq \bigcup _{i = 1}^n V_{x,y_i}$. Dès lors, si on note $\mathcal{O} = \cap_{i = 1}^n U_{x,y_i}$,
+  on obtient un ouvert (comme intersection finie d'ouverts) contenant $x$ et contenu dans $F^c$. Ceci montre
+  bien que $F^c$ est un voisinage ouvert de tout point $x \in F^c$. 
+
+  \qed
+\end{proof}
+
+\begin{proposition}{}
+  Soit $\varphi : X \to Y$ une application continue. Si $X$ est quasi-compact, alors $\varphi (X)$ est
+  quasi-compact.
+\end{proposition}
+
+\begin{remark}
+  La notion d'espace séparable n'est pas stable par passage à l'image d'une application continue. On peut
+  penser à la droite à deux origines que nous verrons plus en détail plus tard.
+\end{remark}
+
+\begin{corollary}{}
+  Soit $\varphi : X \to Y$ une application continue avec $X$ quasi-compact et $Y$ séparé. Alors $\varphi (X)$
+  est compact.
+\end{corollary}
+
+\begin{definition}{(Topologie quotient)}
+	Pour $(X,Ouv (X))$ un espace topologique, muni d'une relation d'équivalence $\sim$, on définit
+	sur $\faktor{X}{\sim}$ une topologie donnée par $Ouv \left(  \faktor{X}{\sim} \right) := \{
+		V \subset \faktor{X}{\sim} ~|~ \pi^{-1} (V) \in Ouv (X)
+		\}$.
+
+	Cette topologie fait de $p : X \to \faktor{X}{\sim}$ une application continue. C'est par ailleurs
+	la topologie la plus fine rendant $p$ continue. De plus, pour $f : X \to Y$ une application
+	entre deux espaces topologiques et compatible avec $\sim$, on a : $f$ continue si, et seulement si $\bar{f} : \faktor{X}{\sim} \to Y$
+	est continue.
+\end{definition}
+
+\begin{remark}
+	D'abord, par la définition de la topologie quotient définie, il est plus difficile d'obtenir des
+	informations dans le cas où on cherche à quotienter le codomaine.
+	À nouveau, on peut étudier ce qui se passe lors d'un passage au quotient au départ et à l'arrivé.
+	Dans ce cas, si $f: X \to Y$ est une application compatible avec les relations d'équivalences
+	$\sim_{X}$ et $\sim_{Y}$ définies respectivement sur $X$ et $Y$, alors $\bar{f}$ passe au quotient
+	et l'application quotient $\bar{f} : \faktor{X}{\sim_{X}} \to \faktor{Y}{\sim_{Y}}$ peut être continue sans que
+	$f$ le soit. En effet, on peut considérer l'application $f : [0,1] \to [0,1]$ avec $f (x) = x$ si $x \neq 0$
+	et $f (0) = 1$. En considérant la relation d'équivalence donnée par $0 \sim 1$ (et les autres éléments
+	étant équivalent uniquement à eux-mêmes), on obtient une application quotient $\bar{f} : \faktor{[0,1]}{\sim}
+		\to \faktor{[0,1]}{\sim}$ continue, sans que $f$ le soit.
+	En revanche, si $f$ est continue, alors $\bar{f}$ l'est également.
+	Cela permet de construire assez simplement des fonctions continues entre espaces quotients : Il suffit
+	d'avoir une application continue entre les espaces de départ qui est compatible avec les relations
+	d'équivalences.
+\end{remark}
+
+On utilise très souvent (notamment en topologie algébrique) un type de relation d'équivalence très particulière
+associée au fait de "recoller" ou "d'écraser" des éléments entre eux. Soit $X$ un espace topologique et $A$ une sous-partie de
+$X$. On sait qu'une relation d'équivalence est équivalente à la donnée d'une partition de l'espace $X$.
+On considère alors la relation d'équivalence associée à la partition donnée par les singletons $\{x\}$
+pour $x \in X \setminus A$, et $A$ tout entier. On notera alors l'espace quotient simplement par
+$\faktor{X}{A}$. Dans ce cas, une application continue $f : X \to Y$ se factorise en une application continue
+$\bar{ f } : \faktor{X}{A} \to Y$ si, et seulement si $f$ est continue et pour tous $a,a' \in A$, $f (a )= f (a')$.
+Dans le cas où on considère également un quotient $\faktor{Y}{B}$, il est suffisant d'avoir $f$ continue
+et $f (A) \subset B$ pour que $f$ se factorise en une application continue quotient $\bar{f} : \faktor{X}{A} \to \faktor{Y}{B}$.
+
+\begin{example}
+	\blank
+	\begin{enumerate}
+		\item Si on reprend l'exemple précédent, on remarque alors que $\faktor{[0,1]}{\sim} = \faktor{[0,1]}{\{0,1\}} \cong \mathbb{S}^1$.
+		      Pour ce faire, il suffit de considérer l'application $\varphi : t \mapsto e^{2i \pi t}$ (identifiant toujours
+		      $\mathbb{R}^2$ à $\mathbb{C}$) qui est surjective (donc $\bar{\varphi}$ l'est), et telle que $\bar{\varphi}$
+		      est injective. De plus, $\bar{\varphi}$ est continue car $\varphi$ l'est.
+		\item Un exemple assez générale d'homéomorphisme d'espaces quotients est dans le cas où l'on a
+		      un homéomorphisme $\varphi : X \to Y$ avec $\varphi (A) = B$. Dès lors, $\faktor{X}{A} \cong_{\bar{\varphi}} \faktor{Y}{B}$.
+	\end{enumerate}
+\end{example}
+
+Il est connu que le passage au quotient ne préserve pas la séparabilité. Nous avons tout de même certaines
+propriétés concernant le caractère $T_1,T_2$ (séparé) des espaces quotients.
+
+\begin{proposition}{}
+  Soit $X$ un espace topologique. L'espace quotient $\faktor{X}{\sim}$ est $T_1$ si, et seulement si
+  les classes d'équivalences sont fermées dans $X$. 
+\end{proposition}
+\begin{proof}
+  Ce résultat est une traduction de la \cref{prop:T1ssisingleton} en observant que les singletons dans
+  l'espace quotient sont précisément les classes d'équivalences dans $X$.
+  \qed
+\end{proof}
+
+\begin{definition}{(Saturé)}
+  Soit $A \subset X$. On définit le saturé de $A$ dans $X$ par $\sim$ par l'ensemble $\pi^{-1} (\pi (A))$.
+  Autrement dit, le saturé de $A$ est l'ensemble des $x \in X$ tel qu'il existe $a \in A$ tel que $x \sim a$.
+
+  On dit que $\sim$ est ouverte si $\pi$ est ouverte, ou de manière équivalente si tout saturé d'un
+  ouvert est ouvert.
+\end{definition}
+
+Ces définitions permettent de savoir plus en détail si un ensemble quotient est séparé ou non.
+
+\begin{proposition}{}
+  \label{prop:quosepgeneral}
+  Si $\faktor{X}{\sim}$ est séparé, alors le graphe de $\sim$ est fermé dans $X \times X$.
+  Réciproquement, si le graphe de $\sim$ est fermé et si $\sim$ est overte, alors $\faktor{X}{\sim}$
+  est séparé.
+\end{proposition}
+
+\begin{proof}
+
+  D'abord, supposons que $\faktor{X}{\sim}$ est séparé, et notong $\mathcal{G}$ le graphe de $\sim$.
+  Montrons que $\mathcal{G}^c$ est ouvert. Pour ce faire, on se donne $(x,y) \in X \times X$ avec $x \nsim y$
+  (ce qui se traduit par $(x,y) \in \mathcal{G}^c$). Dès lors, $\pi (x) \neq \pi (y)$ et par séparation de
+  $\faktor{X}{\sim}$, on peut se donner $U,V \in \textup{Ouv}(\faktor{X}{\sim})$ tels que $\pi (x) \in U$,
+  $\pi (y) \in V$ et $U \cap V = \emptyset$. Alors $\pi^{-1} (U) \times \pi^{-1} (V)$ est un voisinage
+  ouvert de $(x,y)$ et est inclus dans $\mathcal{G}^c$. D'où le résultat.
+
+  Maintenant, supposons que $\mathcal{G}$ est fermé et que $\sim$ est ouverte. Montrons que $\faktor{X}{\sim}$
+  est un espace séparé. Soient $a,b \in \faktor{X}{\sim}$ avec $a \neq b$. On se donne $x,y \in X$ tels que
+  $\pi (x) = a$ et $\pi (y) = b$. Alors, $x \nsim y$ et comme $\mathcal{G}$ est ouvert, on peut se donner
+  un voisinage ouvert $U \times V$ avec $U,V$ des ouverts de $X$ de $(x,y)$ et avec $U \times V \subseteq \mathcal{G}^c$.
+  Dès lors, comme $\pi$ est ouverte, $\pi (U)$ et $\pi (V)$ sont des ouverts de $\faktor{X}{\sim}$,
+  contenant respectivement $a$ et $b$ et étant disjoint car $U,V \subseteq \mathcal{G}^c$.
+
+
+  \qed
+\end{proof} 
+
+Dans le cas où $X$ est compact, on obtient un critère plus satisfaisant : 
+
+\begin{proposition}{}
+  \label{prop:equivquotientsep}
+  Soit $X$ un espace compact. Les assertions suivantes sont équivalentes : 
+
+  \begin{enumerate}
+    \item $\faktor{X}{\sim}$ est séparé.
+    \item $\mathcal{G} := \{ (x,y) \in X \times X ~|~ x \sim y\}$ est fermé dans $X \times X$.
+    \item $\pi : X \to \faktor{X}{\sim}$ est une application fermée (ou $\sim$ est fermée).
+  \end{enumerate}
+\end{proposition}
+
+Pour démontrer cette proposition nous avons besoin d'un lemme intermédiaire reposant sur les espaces
+normaux : 
+
+\begin{lemma}{}
+  Soit $X$ un espace séparé compact. Alors $X$ est normal, c'est-à-dire que pour toute paire de fermés
+  $F_1,F_2$ il existe deux ouverts $U_1,U_2$ de $X$ tels que $F_1 \subseteq U_1, F_2 \subseteq U_2$ et
+  $U_1 \cap U_2 = \emptyset$.
+\end{lemma}
+
+\begin{proof}
+  La même preuve que la \cref{prop:compactestferme} montre que pour tout $y \in F_2$, il existe deux 
+  ouverts $U_{y}, V_{y}$ tels que $F_1 \subseteq U_y$ et $y \in V_{y}$ et $U_y \cap V_y$.
+  Dès lors, on a un recouvrement de $F_2$ par $\bigcup_{y \in F_2} V_{y}$. Par compacité de $F_2$
+  (en tant que fermé d'un compact), on obtient un recouvrement fini, disons $V := V_{y_1} \cup \cdots \cup V_{y_n}$,
+  de $F_2$. Ainsi, $U = \bigcap_{i = 1}^n U_{y_i}$ et $V$ conviennent comme recouvrements
+  disjoints resepctivement de $F_1 $ et de $F_2$.
+  \qed
+\end{proof}
+
+
+\begin{soloproof}
+  De la \cref{prop:equivquotientsep}. 
+
+  Nous avons déjà démontré (i) $\Rightarrow$ (ii) dans la \cref{prop:quosepgeneral}.
+%   Pour l'implication (i) $\Rightarrow$ (iii), il suffit de voir qu'un fermé $F$ de $X$ est quasi-compact,
+%   donc $\pi (F)$ est quasi-compact et $\faktor{X}{\sim}$ étant séparé, $\pi (F)$ est fermé.
+\end{soloproof}
+
+
+
+\begin{proofr}
+  \underline{$(ii) \Rightarrow (iii)$ : } On note $\mathcal{G} = \{ (x,y) \in X \times X ~|~ x \sim y\}$
+  le graphe de $\sim$, que l'on suppose fermé. Montrons que $\pi$ est fermée, ce qui revient à montrer que
+  le saturé de tout fermé est fermé. Soit $F$ un fermé de $X$. On remarque que $\pi^{-1} (\pi ( F)) =
+  \{ x \in X ~|~ \exists f \in F, x \sim f\}$. À l'aide de $\mathcal{G}$, on peut réécrire le saturé de $F$
+  comme suit : $\pi^{-1} ( \pi ( F)) = p_2 ( \mathcal{G} \cap (X \times F)) $ où $p_2: X \times X \to X$ est la projection
+  sur la seconde coordonnées. Or, par hypothèse, $\mathcal{G}$ est fermé, et $X \times F$ également, donc
+  l'intersection est fermée. Comme $X$ est compact, $X \times X$ l'est aussi et alors $\mathcal{G} \cap (X \times F)$
+  est compact. Enfin, l'application $p_2$ étant continue (par hypothèse sur la topologie de l'espace produit $X \times X$)
+  l'image du compact $\mathcal{G} \cap (X \times F)$ par $p_2$ est compact dans $X$ et donc fermé. Finalement, on a bien
+  montré que $\pi ^{-1} ( \pi (F))$ est fermé pour $F$ fermé.
+
+
+\end{proofr}  
+
+\proofspace
+
+\begin{proofr}
+  \underline{$(iii) \Rightarrow (i)$ : } Supposons que $\pi$ est fermée. Montrons que $\faktor{X}{\sim}$ est séparé.
+
+  Soient $y_1 \neq y_2$ deux éléments distincts de $Y = \faktor{X}{\sim}$. Comme $X$ est séparé (car compact),
+  il est en particulier $T_1$ donc les singletons sont fermés, donc pour $x_1 \in X$ tel que $y_1 = \pi (x_1)$,
+  on a que $\{x_1\}$ est fermé. Par hypothèse sur $\pi$, $\pi (\{ x_1\}) = \{ \pi (x_1)\} = \{y_1\}$ est fermé.
+  De même, $\{ y_2\}$ est fermé. Posons $X_i = \pi^{-1} (\{ y_i\})$ pour $i = 1$ ou 2. Ces deux ensembles sont
+  des fermés disjoints de $X$.
+  On peut appliquer le lemme précédent pour obtenir deux ouverts disjoints $U,V$ tels que $X_1 \subseteq U$,
+  $X_2 \subseteq V$ et $U \cap V = \emptyset$.
+  Posons alors $\mathcal{O}_1 := \pi (U^c)^c$ et $\mathcal{O}_2 := \pi (V^c ) ^c$. Ce sont tous deux des ouverts
+  disjoints et contenant respectivement $y_1$ et $y_2$, ce qui conclut que $Y$ est séparé.
+\end{proofr}  
+
+\begin{proofe}
+  
+  \qed
+\end{proofe}
+
+Un exemple d'utilisation très simple de ce résultat est le suivant :
+
+\begin{corollary}{}
+  Si $X$ est compact et $A$ est un fermé de $X$, alors $\faktor{X}{A}$ est compact.
+\end{corollary}
+
+\begin{example}
+  \label{ex:BnSnhomeo}
+  L'espace $\faktor{B^n}{S^{n-1}}$ est compact.
+  Une autre manière d'obtenir ce résultat est à l'aide d'un résultat plus fort provenant de l'homéomorphisme
+  $\faktor{B^n}{S^{n-1}}\simeq S^n$. Pour montrer cela, on considère $\varphi : x \mapsto \begin{cases}
+    p_N (2x) \textup{ si } \norm{x} \leq 1/2 \\
+    p_N ( \frac{x}{1-\norm{x}} ) \textup{ sinon}
+  \end{cases}$. $\varphi$ est une application continue qui se factorise en une application 
+  $\bar{\varphi}: \faktor{B^n}{S^{n-1}} \to S^n$ qui est continue par continuité de $\varphi$.
+  On montre aisément que $\bar{\varphi}$ est bijective (car $\varphi$ est surjective
+  et l'injectivité de $\bar{\varphi}$ se déduit facilement).
+  Il reste à montrer que $\bar{\varphi}$ est un homéomorphisme. Pour cela, il suffit de montrer qu'elle
+  est fermée. Or, comme $B^n$ est quasi-compact, il en est de même pour son quotient $\faktor{B^n}{S^{n-1}}$,
+  et $S^n$ étant séparé, on en déduit que $\bar{\varphi}$ est fermée.
+
+\end{example}
+
+Une autre forme de quotient intéressant et utile est celle provenant d'une action de groupe sur un ensemble.
+Ces quotients ont également de bonnes caractérisations associées et permettent par ailleurs de définir
+des objets géométriques plus complexes tels que des variétés différentielles.
+
+\begin{definition}{}
+	Soit $X$ un espace topologique et $G$ un groupe agissant sur $X$. On dit que l'action est :
+
+	\begin{enumerate}
+		\item continue si pour tout $g \in G$, $g \cdot : x \in X \mapsto gx$ est continue.
+		\item lisse si pour tout $g \in G$, $g \cdot$ est lisse.
+	\end{enumerate}
+\end{definition}
+
+À noter que chacune de ces applications étant également inversibles, nous obtenons alors comme définition
+équivalente que l'on ait la donnée d'un morphisme de groupe $G \to \textup{Homeo} (X)$, ou $G \to \textup{Diff}^{\infty}(X)$.
+
+\begin{definition}{}
+	Soit $X$ un espace topologique et $G$ un groupe agissant sur $X$. On dit que l'action est effective
+	si pour $g \neq 1_G$, $g \cdot$ n'est pas l'identité, ou de manière équivalente, si $G \to \Sym (X)$
+	est injective.
+\end{definition}
+
+Passons maintenant aux questions de la possibilité de faire de $X/G$ une variété différentielle, i.e.
+un espace séparé à base dénombrable et possédant un atlas (maximal). Commençons par traiter de la question
+de la séparabilité.
+
+\begin{definition}{}
+	On dit que l'action de $G$ sur $X$ un espace localement compact est propre ($G$ agit proprement) si
+	pour tous $K,L \subset_{C} X$, $\{ g \in G ~|~ gK \cap L \neq \emptyset \}$ est $\textup{compact}^{*}$.
+	Autrement dit, l'action est propre si pour tout $g \in G$ l'application $g \cdot$ est propre.
+	Dans le cas où $G$ est muni de la topologie discrète (ce qui arrivera souvent), on peut remplacer
+	$\textup{compact}^{*}$ simplement par fini.
+\end{definition}
+
+\begin{example}
+	\blank
+	\begin{enumerate}
+		\item Un groupe fini opère proprement
+		\item L'action de $\mathbb{Z}^{m}$ sur $\mathbb{R}^{m}$ donnée par translation est propre :
+		      $n \cdot x = n+x = (n_1+x_1,\ldots,n_m)$.
+		\item L'action de $\mathbb{Z}^2$ sur $\mathbb{R}$ donnée par $(n,m)\cdot x = n + m \alpha + x$
+		      avec $\alpha \notin \mathbb{Q}$ fixé n'est pas propre (Voir les sous-groupes de $(\mathbb{R},+)$).
+	\end{enumerate}
+	Les trois actions étant considérés pour la topologie discrète.
+\end{example}
+
+Contrairement au cadre usuel des quotients, les actions de groupes donnent un cadre plus agréable de travail
+(et sont souvent naturelles pour définir des quotients de toute manière).
+
+
+
+\begin{proposition}{}
+	Soit $X$ un espace topologique et $G$ agissant sur $X$. Alors :
+
+	\begin{enumerate}
+		\item Pour tout espace topologique $Y$ et pour toute application $f \in \mathcal{C}(X/G,Y)$,
+		      $f$ est continue si, et seulement si $f \circ p$ l'est
+		\item Si $G$ agit continuement, alors pour tout $U \in Ouv (X)$, $p (U) \in Ouv (X/G)$ (i.e. l'application
+		      $p$ est ouverte).
+		\item Si de plus $X$ est localement compact (i.e. séparé et admet une base de voisinage compact)
+		      et $G$ est un groupe discret agissant proprement sur $X$, alors $X/G$ est localement compact.
+	\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+	Le point (i) est immédiat par définition de la topologie quotient (l'application de départ est continue
+	si, et seulement si l'application quotient l'est, mais $f \circ p$ convient comme application "de départ").
+
+	Pour le point (ii), pour $U \in Ouv (X)$, et $y \in X$, on a les équivalences suivantes :
+
+	\begin{align*}
+		y \in p^{-1} ( p (U) ) & \Leftrightarrow p (y) \in p (U)                           \\
+		                       & \Leftrightarrow \exists x \in U, p (y) = p (x)            \\
+		                       & \Leftrightarrow \exists x \in U, \exists g \in G, y = g x \\
+		                       & \Leftrightarrow \exists g \in G, y \in gU                 \\
+		                       & \Leftrightarrow y \in \bigcup_{g \in G} gU
+	\end{align*}
+	Or, les applications $g \cdot$ sont des homéomorphismes, donc sont des applications ouvertes et alors
+	$p ^{-1} ( p ( U)) = \bigcup_{g \in G} gU$ est une réunion d'ouverts donc est un ouvert.
+
+	Montrons alors le point (iii). Pour ce faire, nous allons d'abord montrer que $X/G$ est séparé.
+	On pose $x,y \in X$ tels que $Gx \neq Gy$ (ou $y \notin Gx$).
+	Il suffit de trouver deux ouverts $U, V$ de $X$ tels que $gU \cap g'V = \emptyset$ pour tout $g,g' \in G$,
+	ou encore $U \cap gV = \emptyset$ pour tout $g \in G$.
+
+	On se donne $K$ et $L$ des voisinages compacts respectivement de $x$ et $y$.
+	Par hypothèse, on peut se donner $n \in \mathbb{N}$ et $ H := \{ g_1,\ldots,g_n \} \subset G$ tels que
+	$g_i K \cap L \neq \emptyset$ (et tout $g \in G \setminus H$ vérifie $gK \cap L = \emptyset$).
+	Mais par hypothèse, $y \notin Gx$, donc $y \neq g_i x$ pour tout
+	$i \in \llbracket 1,n \rrbracket$. $X$ est un espace séparé, donc on peut se donner également
+	$U_i$ un voisinage ouvert de $g_i x$ et $V_i$ un voisinage ouvert de $y$ tels que $U_i \cap V_i = \emptyset$.
+	Enfin, comme $K$ et $L$ sont des voisinages (compacts) respectivement de $x$ et $y$, on peut également se donner $U_0, V_0$
+	des ouverts contenant respectivement $x$ et $y$. Enfin, on pose $U = U_0 \cap \bigcap_{i = 1}^{n} g_i ^{-1} \cdot U_i$ et $V = \bigcap_{i = 0}^{n} V_i$.
+	On a $x \in U$ et $y \in V$. Il suffit de vérifier que $gU \cap V = \emptyset$ pour tout $g \in G$.
+	Soit $g \in G$. Il y a deux cas à traiter.
+
+	\begin{itemize}
+		\item Si $g \in H$, alors $gU \subset gU_i$ pour un certain $i \in \llbracket 1,n \rrbracket$ et alors $gU \cap V \subset g_iU_i \cap V_i = \emptyset$.
+		\item Si $g \notin H$, alors $gU \cap V \subset gU_0 \cap V_0 \subset g K \cap L = \emptyset$ car $g \notin H$.
+	\end{itemize}
+
+	Dans tous les cas, $gU \cap V = \emptyset$.
+	Puis $p (U) \cap p (V) = \emptyset$ avec $p (x) \in p (U)$ et $p ( y ) \in p (V)$.
+	Donc $X/G$ est séparé.
+
+
+	Enfin, on montre que $X/G$ est localement compact car $X$ l'est.
+	Pour $x \in U \subset K$ avec $U \in Ouv (X)$ et $K \subset_{C} X$, on a $p (x) \in p (U) \subset p (K)$
+	de sorte que $p (U)$ est ouvert par le point (ii), et $p (K)$ est compact par continuité de $p$ et
+	car $X/G$ est séparé d'après ce que l'on vient de montrer.
+
+	\qed
+\end{proof}

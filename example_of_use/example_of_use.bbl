@@ -1,0 +1,803 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{ynt/global//global/global/global}
+    \entry{bredon_topology_1993}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=9c4bb39f297b8837de2c1a53b0b3e7db}{%
+           family={Bredon},
+           familyi={B\bibinitperiod},
+           given={Glen\bibnamedelima E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York, {NY}}%
+      }
+      \list{publisher}{1}{%
+        {Springer New York}%
+      }
+      \strng{namehash}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \strng{fullhash}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \strng{fullhashraw}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \strng{bibnamehash}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \strng{authorbibnamehash}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \strng{authornamehash}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \strng{authorfullhash}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \strng{authorfullhashraw}{9c4bb39f297b8837de2c1a53b0b3e7db}
+      \field{labelalpha}{Bre93}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1-4419-3103-0 978-1-4757-6848-0}
+      \field{series}{Graduate Texts in Mathematics}
+      \field{title}{Topology and Geometry}
+      \field{volume}{139}
+      \field{year}{1993}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1007/978-1-4757-6848-0
+      \endverb
+    \endentry
+    \entry{perrin_cours_1996}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=ccd6c7f737dfca346af07ec7a3ab5bd7}{%
+           family={Perrin},
+           familyi={P\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Paris}%
+      }
+      \list{publisher}{1}{%
+        {Ellipses}%
+      }
+      \strng{namehash}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \strng{fullhash}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \strng{fullhashraw}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \strng{bibnamehash}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \strng{authorbibnamehash}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \strng{authornamehash}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \strng{authorfullhash}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \strng{authorfullhashraw}{ccd6c7f737dfca346af07ec7a3ab5bd7}
+      \field{labelalpha}{Per96}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-2-7298-5552-9}
+      \field{series}{{CAPES}-{AGREG} mathématiques}
+      \field{title}{Cours d'algèbre}
+      \field{year}{1996}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{hatcher_algebraic_2001}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=0a94eadf86d8b878d4c37bc5640e53e3}{%
+           family={Hatcher},
+           familyi={H\bibinitperiod},
+           given={Allen},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge university press}%
+      }
+      \strng{namehash}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \strng{fullhash}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \strng{fullhashraw}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \strng{bibnamehash}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \strng{authorbibnamehash}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \strng{authornamehash}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \strng{authorfullhash}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \strng{authorfullhashraw}{0a94eadf86d8b878d4c37bc5640e53e3}
+      \field{labelalpha}{Hat01}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-0-521-79540-1}
+      \field{title}{Algebraic topology}
+      \field{year}{2001}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb PDF:/home/romain/Zotero/storage/LWQIK3LC/Hatcher - 2001 - Algebraic topology.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{lang_fundamentals_2001}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=88c92ddced8d93c4ed4df52ee477b0c6}{%
+           family={Lang},
+           familyi={L\bibinitperiod},
+           given={Serge},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York Heidelberg}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \strng{fullhash}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \strng{fullhashraw}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \strng{bibnamehash}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \strng{authorbibnamehash}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \strng{authornamehash}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \strng{authorfullhash}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \strng{authorfullhashraw}{88c92ddced8d93c4ed4df52ee477b0c6}
+      \field{labelalpha}{Lan01}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Corrected second printing}
+      \field{isbn}{978-0-387-98593-0}
+      \field{number}{191}
+      \field{pagetotal}{535}
+      \field{series}{Graduate texts in mathematics}
+      \field{title}{Fundamentals of differential geometry}
+      \field{year}{2001}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Table of Contents PDF:/home/romain/Zotero/storage/YIARDA9H/Lang - 2001 - Fundamentals of differential geometry.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{adamek_abstract_2004}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=458563ee2b48166433d05399be31e2a5}{%
+           family={Adámek},
+           familyi={A\bibinitperiod},
+           given={Jiří},
+           giveni={J\bibinitperiod}}}%
+        {{hash=03d5107fd2120578a0139c1f592304c6}{%
+           family={Herrlich},
+           familyi={H\bibinitperiod},
+           given={Horst},
+           giveni={H\bibinitperiod}}}%
+        {{hash=5ed586277d0e542f7b5022f2b5a8efe7}{%
+           family={Strecker},
+           familyi={S\bibinitperiod},
+           given={George\bibnamedelima E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Mineola, {NY}}%
+      }
+      \list{publisher}{1}{%
+        {Dover Publ}%
+      }
+      \strng{namehash}{a961f70e136ee0702747843ecd48ca4b}
+      \strng{fullhash}{a961f70e136ee0702747843ecd48ca4b}
+      \strng{fullhashraw}{a961f70e136ee0702747843ecd48ca4b}
+      \strng{bibnamehash}{a961f70e136ee0702747843ecd48ca4b}
+      \strng{authorbibnamehash}{a961f70e136ee0702747843ecd48ca4b}
+      \strng{authornamehash}{a961f70e136ee0702747843ecd48ca4b}
+      \strng{authorfullhash}{a961f70e136ee0702747843ecd48ca4b}
+      \strng{authorfullhashraw}{a961f70e136ee0702747843ecd48ca4b}
+      \field{labelalpha}{AHS04}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-0-486-46934-8}
+      \field{pagetotal}{517}
+      \field{series}{Dover books on mathematics}
+      \field{shorttitle}{Abstract and concrete categories}
+      \field{title}{Abstract and concrete categories: the joy of cats}
+      \field{year}{2004}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb PDF:/home/romain/Zotero/storage/SPJY9JIH/Adámek et al. - 2004 - Abstract and concrete categories the joy of cats.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{lafontaine_introduction_2010}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=9ef99896e68081764d69329ef381f181}{%
+           family={Lafontaine},
+           familyi={L\bibinitperiod},
+           given={Jacques},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Les Ulis}%
+      }
+      \list{publisher}{1}{%
+        {{EDP} sciences}%
+      }
+      \strng{namehash}{9ef99896e68081764d69329ef381f181}
+      \strng{fullhash}{9ef99896e68081764d69329ef381f181}
+      \strng{fullhashraw}{9ef99896e68081764d69329ef381f181}
+      \strng{bibnamehash}{9ef99896e68081764d69329ef381f181}
+      \strng{authorbibnamehash}{9ef99896e68081764d69329ef381f181}
+      \strng{authornamehash}{9ef99896e68081764d69329ef381f181}
+      \strng{authorfullhash}{9ef99896e68081764d69329ef381f181}
+      \strng{authorfullhashraw}{9ef99896e68081764d69329ef381f181}
+      \field{labelalpha}{Laf10}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Nouvelle éd}
+      \field{isbn}{978-2-7598-0572-3}
+      \field{series}{Collection Grenoble sciences}
+      \field{title}{Introduction aux variétés différentielles}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{lee_introduction_2012}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=36896354ee3aedc1a13d683ea773634e}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={John\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York, {NY}}%
+      }
+      \list{publisher}{1}{%
+        {Springer New York}%
+      }
+      \strng{namehash}{36896354ee3aedc1a13d683ea773634e}
+      \strng{fullhash}{36896354ee3aedc1a13d683ea773634e}
+      \strng{fullhashraw}{36896354ee3aedc1a13d683ea773634e}
+      \strng{bibnamehash}{36896354ee3aedc1a13d683ea773634e}
+      \strng{authorbibnamehash}{36896354ee3aedc1a13d683ea773634e}
+      \strng{authornamehash}{36896354ee3aedc1a13d683ea773634e}
+      \strng{authorfullhash}{36896354ee3aedc1a13d683ea773634e}
+      \strng{authorfullhashraw}{36896354ee3aedc1a13d683ea773634e}
+      \field{labelalpha}{Lee12}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1-4419-9981-8 978-1-4419-9982-5}
+      \field{langid}{english}
+      \field{series}{Graduate Texts in Mathematics}
+      \field{title}{Introduction to Smooth Manifolds}
+      \field{urlday}{10}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{volume}{218}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1007/978-1-4419-9982-5
+      \endverb
+      \verb{file}
+      \verb PDF:/home/romain/Zotero/storage/JTXUADDF/Lee - 2012 - Introduction to Smooth Manifolds.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/978-1-4419-9982-5
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/978-1-4419-9982-5
+      \endverb
+    \endentry
+    \entry{jeanneret_invitation_2014}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=cce049a8b0410917b98c79b4dafefecd}{%
+           family={Jeanneret},
+           familyi={J\bibinitperiod},
+           given={Alain},
+           giveni={A\bibinitperiod}}}%
+        {{hash=10d5780e03214700f4660a5b3a476084}{%
+           family={Lines},
+           familyi={L\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Toulouse}%
+      }
+      \list{publisher}{1}{%
+        {Cépaduès éd}%
+      }
+      \strng{namehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{fullhash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{fullhashraw}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{bibnamehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authorbibnamehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authornamehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authorfullhash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authorfullhashraw}{b31b7acca544450a84df0d09897fa4d6}
+      \field{extraname}{1}
+      \field{labelalpha}{JL14}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extraalpha}{1}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-2-36493-126-8}
+      \field{title}{Invitation à la topologie algébrique. Tome I, Homologie}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{jeanneret_invitation_2014-1}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=cce049a8b0410917b98c79b4dafefecd}{%
+           family={Jeanneret},
+           familyi={J\bibinitperiod},
+           given={Alain},
+           giveni={A\bibinitperiod}}}%
+        {{hash=10d5780e03214700f4660a5b3a476084}{%
+           family={Lines},
+           familyi={L\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cépaduès-éditions}%
+      }
+      \strng{namehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{fullhash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{fullhashraw}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{bibnamehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authorbibnamehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authornamehash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authorfullhash}{b31b7acca544450a84df0d09897fa4d6}
+      \strng{authorfullhashraw}{b31b7acca544450a84df0d09897fa4d6}
+      \field{extraname}{2}
+      \field{labelalpha}{JL14}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extraalpha}{2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-2-36493-127-5}
+      \field{title}{Invitation à la topologie algébrique. Tome {II}, Cohomologie, variétés}
+      \field{volume}{2}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{amrani_calcul_2019}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=977031460e82a61f9b69d857958bae49}{%
+           family={Amrani},
+           familyi={A\bibinitperiod},
+           given={Mohammed\bibnamedelima el-},
+           giveni={M\bibinitperiod\bibinitdelim e\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Ellipses}%
+      }
+      \strng{namehash}{977031460e82a61f9b69d857958bae49}
+      \strng{fullhash}{977031460e82a61f9b69d857958bae49}
+      \strng{fullhashraw}{977031460e82a61f9b69d857958bae49}
+      \strng{bibnamehash}{977031460e82a61f9b69d857958bae49}
+      \strng{authorbibnamehash}{977031460e82a61f9b69d857958bae49}
+      \strng{authornamehash}{977031460e82a61f9b69d857958bae49}
+      \strng{authorfullhash}{977031460e82a61f9b69d857958bae49}
+      \strng{authorfullhashraw}{977031460e82a61f9b69d857958bae49}
+      \field{labelalpha}{Amr19}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-2-340-03300-9}
+      \field{shorttitle}{Calcul différentiel}
+      \field{title}{Calcul différentiel: une approche progressive et pratique enrichie de 215 exercices corrigés}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{assem_introduction_2022}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=f41b388f37389300ba0b3c5218a92f7f}{%
+           family={Assem},
+           familyi={A\bibinitperiod},
+           given={Ibrahim},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Paris}%
+      }
+      \list{publisher}{1}{%
+        {Calvage \& Mounet}%
+      }
+      \strng{namehash}{f41b388f37389300ba0b3c5218a92f7f}
+      \strng{fullhash}{f41b388f37389300ba0b3c5218a92f7f}
+      \strng{fullhashraw}{f41b388f37389300ba0b3c5218a92f7f}
+      \strng{bibnamehash}{f41b388f37389300ba0b3c5218a92f7f}
+      \strng{authorbibnamehash}{f41b388f37389300ba0b3c5218a92f7f}
+      \strng{authornamehash}{f41b388f37389300ba0b3c5218a92f7f}
+      \strng{authorfullhash}{f41b388f37389300ba0b3c5218a92f7f}
+      \strng{authorfullhashraw}{f41b388f37389300ba0b3c5218a92f7f}
+      \field{labelalpha}{Ass22}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-2-916352-97-8}
+      \field{number}{130}
+      \field{series}{Mathématiques en devenir}
+      \field{title}{Introduction au langage catégorique}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{felix_topologie_2022}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=359f84192edb3b033eba8962faae82c2}{%
+           family={Félix},
+           familyi={F\bibinitperiod},
+           given={Yves},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=b4975dc0c567c3cd32892710642af3e0}{%
+           family={Tanré},
+           familyi={T\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Dunod}%
+      }
+      \strng{namehash}{0bdab33121e3c3accb74912fc86ffafb}
+      \strng{fullhash}{0bdab33121e3c3accb74912fc86ffafb}
+      \strng{fullhashraw}{0bdab33121e3c3accb74912fc86ffafb}
+      \strng{bibnamehash}{0bdab33121e3c3accb74912fc86ffafb}
+      \strng{authorbibnamehash}{0bdab33121e3c3accb74912fc86ffafb}
+      \strng{authornamehash}{0bdab33121e3c3accb74912fc86ffafb}
+      \strng{authorfullhash}{0bdab33121e3c3accb74912fc86ffafb}
+      \strng{authorfullhashraw}{0bdab33121e3c3accb74912fc86ffafb}
+      \field{labelalpha}{FT22}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-2-10-084658-0}
+      \field{series}{Sciences sup}
+      \field{title}{Topologie algébrique}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{harari_anneaux_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=89676dbdde2de7cab5d8e769f222c2f8}{%
+           family={Harari},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Orsay}%
+      }
+      \strng{namehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{bibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorbibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authornamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \field{extraname}{1}
+      \field{labelalpha}{Har23}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extraalpha}{1}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Anneaux commutatifs}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Texte intégral:/home/romain/Zotero/storage/QD53J8RQ/Harari - 2023 - Anneaux commutatifs.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/ring24.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/ring24.pdf
+      \endverb
+    \endentry
+    \entry{harari_corps_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=89676dbdde2de7cab5d8e769f222c2f8}{%
+           family={Harari},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Orsay}%
+      }
+      \strng{namehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{bibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorbibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authornamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \field{extraname}{2}
+      \field{labelalpha}{Har23}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extraalpha}{2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Corps, Théorie de Galois}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Texte intégral:/home/romain/Zotero/storage/RVHSU2CG/Harari - 2023 - Corps, Théorie de Galois.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/galois24.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/galois24.pdf
+      \endverb
+    \endentry
+    \entry{harari_groupes_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=89676dbdde2de7cab5d8e769f222c2f8}{%
+           family={Harari},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Orsay}%
+      }
+      \strng{namehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{bibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorbibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authornamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \field{extraname}{3}
+      \field{labelalpha}{Har23}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extraalpha}{3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Groupes}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Texte intégral:/home/romain/Zotero/storage/63JBBR6Y/Harari - 2023 - Groupes.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/group24.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/group24.pdf
+      \endverb
+    \endentry
+    \entry{harari_modules_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=89676dbdde2de7cab5d8e769f222c2f8}{%
+           family={Harari},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Orsay}%
+      }
+      \strng{namehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{fullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{bibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorbibnamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authornamehash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhash}{89676dbdde2de7cab5d8e769f222c2f8}
+      \strng{authorfullhashraw}{89676dbdde2de7cab5d8e769f222c2f8}
+      \field{extraname}{4}
+      \field{labelalpha}{Har23}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extraalpha}{4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Modules sur un anneau commutatif}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Texte intégral:/home/romain/Zotero/storage/FI3ZKEXZ/Harari - 2023 - Modules sur un anneau commutatif.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/modules24.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.imo.universite-paris-saclay.fr/~david.harari/enseignement/m1alg24/modules24.pdf
+      \endverb
+    \endentry
+    \entry{massot_structures_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=78d45d5373700cf1e27d7b3776f54ba7}{%
+           family={Massot},
+           familyi={M\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Orsay}%
+      }
+      \strng{namehash}{78d45d5373700cf1e27d7b3776f54ba7}
+      \strng{fullhash}{78d45d5373700cf1e27d7b3776f54ba7}
+      \strng{fullhashraw}{78d45d5373700cf1e27d7b3776f54ba7}
+      \strng{bibnamehash}{78d45d5373700cf1e27d7b3776f54ba7}
+      \strng{authorbibnamehash}{78d45d5373700cf1e27d7b3776f54ba7}
+      \strng{authornamehash}{78d45d5373700cf1e27d7b3776f54ba7}
+      \strng{authorfullhash}{78d45d5373700cf1e27d7b3776f54ba7}
+      \strng{authorfullhashraw}{78d45d5373700cf1e27d7b3776f54ba7}
+      \field{labelalpha}{Mas23}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Structures algébriques fondamentales}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Texte intégral:/home/romain/Zotero/storage/E3DZ3Q83/Massot - 2023 - Structures algébriques fondamentales.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.imo.universite-paris-saclay.fr/~patrick.massot/enseignement/poly_alg.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.imo.universite-paris-saclay.fr/~patrick.massot/enseignement/poly_alg.pdf
+      \endverb
+    \endentry
+    \entry{valette_homotopy_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=8a600d804d955ee5b30b3637412cdb1b}{%
+           family={Valette},
+           familyi={V\bibinitperiod},
+           given={Bruno},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{8a600d804d955ee5b30b3637412cdb1b}
+      \strng{fullhash}{8a600d804d955ee5b30b3637412cdb1b}
+      \strng{fullhashraw}{8a600d804d955ee5b30b3637412cdb1b}
+      \strng{bibnamehash}{8a600d804d955ee5b30b3637412cdb1b}
+      \strng{authorbibnamehash}{8a600d804d955ee5b30b3637412cdb1b}
+      \strng{authornamehash}{8a600d804d955ee5b30b3637412cdb1b}
+      \strng{authorfullhash}{8a600d804d955ee5b30b3637412cdb1b}
+      \strng{authorfullhashraw}{8a600d804d955ee5b30b3637412cdb1b}
+      \field{labelalpha}{Val24}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Homotopy theories}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Texte intégral:/home/romain/Zotero/storage/5K2CV96A/Valette - 2024 - Homotopy theories.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.math.univ-paris13.fr/~vallette/download/Homotopy%20Theories%202024.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.math.univ-paris13.fr/~vallette/download/Homotopy%20Theories%202024.pdf
+      \endverb
+    \endentry
+    \entry{berhuy_algebre_2025}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=3813d0fc2aba838718c9067a9a7aa843}{%
+           family={Berhuy},
+           familyi={B\bibinitperiod},
+           given={Grégory},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Calvage \& Mounet}%
+      }
+      \strng{namehash}{3813d0fc2aba838718c9067a9a7aa843}
+      \strng{fullhash}{3813d0fc2aba838718c9067a9a7aa843}
+      \strng{fullhashraw}{3813d0fc2aba838718c9067a9a7aa843}
+      \strng{bibnamehash}{3813d0fc2aba838718c9067a9a7aa843}
+      \strng{authorbibnamehash}{3813d0fc2aba838718c9067a9a7aa843}
+      \strng{authornamehash}{3813d0fc2aba838718c9067a9a7aa843}
+      \strng{authorfullhash}{3813d0fc2aba838718c9067a9a7aa843}
+      \strng{authorfullhashraw}{3813d0fc2aba838718c9067a9a7aa843}
+      \field{labelalpha}{Ber25}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{2-493230-32-9}
+      \field{pagetotal}{1308}
+      \field{title}{Algèbre : le grand combat}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{munkres_elements_2025}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=681c503f86c5b4758bc41fce37310d03}{%
+           family={Munkres},
+           familyi={M\bibinitperiod},
+           given={James\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=4219fdd521cdc0d8324b96d7942de586}{%
+           family={Krantz},
+           familyi={K\bibinitperiod},
+           given={Steven\bibnamedelima G.},
+           giveni={S\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=d61ef5d5833ad2041b16ce1539769f57}{%
+           family={Parks},
+           familyi={P\bibinitperiod},
+           given={Harold\bibnamedelima R.},
+           giveni={H\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Boca Raton}%
+      }
+      \list{publisher}{1}{%
+        {{CRC} Press}%
+      }
+      \strng{namehash}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \strng{fullhash}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \strng{fullhashraw}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \strng{bibnamehash}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \strng{authorbibnamehash}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \strng{authornamehash}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \strng{authorfullhash}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \strng{authorfullhashraw}{0c0ed8912b06ff4f1362c782577f4ce3}
+      \field{labelalpha}{MKP25}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{"This classic text appears here in a new edition for the first time in four decades. The new edition, with the aid of two new authors, brings it up to date for a new generation of mathematicians and mathematics students. Elements of Algebraic Topology provides the most concrete approach to the subject. With coverage of homology and cohomology theory, universal coefficient theorems, Kunneth theorem, duality in manifolds, and applications to classical theorems of point-set topology, this book is perfect for communicating complex topics and the fun nature of algebraic topology for beginners. This edition retains the essential features of the original book. Most of the notation and terminology is the same. There are some useful additions. There is a new introduction to homotopy theory. A new Index of Notation is included. Many new exercises are added. Algebraic topology is a cornerstone of modern mathematics. Every working mathematician should have at least an acquaintance with the subject. This book, which is based largely on the theory of triangulations, provides such an introduction. It should be accessible to a broad cross-section of the profession-both students and senior mathematicians. Students should have some familiarity with general topology. Algebraic topology is a cornerstone of modern mathematics. Every working mathematician should have at least an acquaintance with the subject. This book, which is based largely on the theory of triangulations, provides such an introduction. It should be accessible to a broad cross-section of the profession-both students and senior mathematicians. Students should have some familiarity with general topology"--}
+      \field{edition}{Second edition}
+      \field{isbn}{978-1-032-76554-9 978-1-041-02924-3}
+      \field{title}{Elements of algebraic topology}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb PDF:/home/romain/Zotero/storage/T7TWP3VZ/Munkres et al. - 2025 - Elements of algebraic topology.pdf:application/pdf
+      \endverb
+      \keyw{Algebraic topology}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
